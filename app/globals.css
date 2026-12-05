@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-ink text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c9d3e6;
+    border-radius: 99px;
+  }
+}
+
+@layer components {
+  /* Moldura de telemóvel (estilo mockup da referência) */
+  .phone-stage {
+    @apply min-h-screen w-full flex items-center justify-center p-0 sm:p-6 lg:gap-14;
+    background:
+      radial-gradient(1100px 600px at 15% -10%, rgba(46, 124, 246, 0.25), transparent 60%),
+      radial-gradient(1000px 600px at 110% 110%, rgba(124, 58, 237, 0.28), transparent 55%),
+      #0b1324;
+  }
+  .phone {
+    @apply relative flex shrink-0 flex-col overflow-hidden bg-bg;
+    width: min(400px, 100vw);
+    height: 100svh;
+  }
+  @screen sm {
+    .phone {
+      border-radius: 2.75rem;
+      border: 11px solid #0e1a33;
+      box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.04);
+      height: min(860px, 94svh);
+    }
+  }
+
+  .card {
+    @apply bg-surface rounded-2xl border border-line shadow-soft;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-semibold transition-colors;
+  }
+  .tab {
+    @apply flex-1 rounded-xl px-3 py-2 text-[13px] font-semibold transition-colors text-center;
+  }
+}
+
+@layer utilities {
+  .bg-brand-gradient {
+    background-image: linear-gradient(135deg, #2e7cf6 0%, #5b5bf0 48%, #7c3aed 100%);
+  }
+  .bg-brand-gradient-soft {
+    background-image: linear-gradient(135deg, #eaf0fe 0%, #f0ecfe 100%);
+  }
+  .text-brand-gradient {
+    background-image: linear-gradient(120deg, #2e7cf6 0%, #7c3aed 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .ring-brand {
+    box-shadow: 0 0 0 3px rgba(91, 91, 240, 0.18);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .skeleton {
+    background: linear-gradient(90deg, #eef2fb 25%, #f7f9fe 50%, #eef2fb 75%);
+    background-size: 936px 100%;
+    animation: shimmer 1.4s linear infinite;
+    @apply rounded-lg;
+  }
+  @keyframes shimmer {
+    0% { background-position: -468px 0; }
+    100% { background-position: 468px 0; }
+  }
+  /* Slider de orçamento */
+  .range-brand {
+    @apply h-2 w-full cursor-pointer appearance-none rounded-full;
+    background: #e6ebf5;
+  }
+  .range-brand::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 26px;
+    width: 26px;
+    border-radius: 9999px;
+    background: #4f5bf0;
+    border: 4px solid #ffffff;
+    box-shadow: 0 3px 10px rgba(79, 91, 240, 0.5);
+    cursor: pointer;
+  }
+  .range-brand::-moz-range-thumb {
+    height: 26px;
+    width: 26px;
+    border-radius: 9999px;
+    background: #4f5bf0;
+    border: 4px solid #ffffff;
+    box-shadow: 0 3px 10px rgba(79, 91, 240, 0.5);
+    cursor: pointer;
+  }
+}
