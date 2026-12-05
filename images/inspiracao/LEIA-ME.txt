@@ -1,0 +1,22 @@
+PASTA DAS FOTOS DE INSPIRAÇÃO
+=============================
+
+Coloca aqui as tuas fotos das ideias, com nomes simples:
+
+   01.jpg
+   02.jpg
+   03.jpg
+   ...
+   10.jpg
+
+Regras:
+- Usa .jpg ou .png.
+- O nome do ficheiro tem de ser IGUAL ao que escreveste no campo "Foto"
+  do documento Word (Modelo-Ideias-Doable.docx). Ex.: se no Word puseste
+  "03.jpg", a foto aqui tem de se chamar 03.jpg.
+- Formato ideal: horizontal ou quadrado, pelo menos 800 px de largura.
+
+Depois é só devolveres o Word preenchido + esta pasta com as fotos.
+Eu ligo cada foto à ideia certa dentro da app.
+
+(Na app, estas fotos ficam acessíveis em /images/inspiracao/01.jpg, etc.)
