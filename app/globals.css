@@ -42,7 +42,13 @@
       border-radius: 2.75rem;
       border: 11px solid #0e1a33;
       box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.04);
+      /* Keep a real iPhone proportion (9:19.5): width follows the height, so on
+         short screens (e.g. 13.3" laptops) the frame stays tall & narrow instead
+         of becoming almost square. */
+      aspect-ratio: 9 / 19.5;
       height: min(860px, 94svh);
+      width: auto;
+      max-width: min(400px, 100vw);
     }
   }
 
