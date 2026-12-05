@@ -11,7 +11,7 @@ import {
   DeliveryScreen, BuildScreen, ConsultingScreen, DoneScreen, ExecutionScreen,
 } from "@/components/Screens";
 import { expertById, CAMERA_ROLL, type Tier, type StoreId, type Address, type StepVideo, type ExpertService } from "@/lib/data";
-import { eur } from "@/lib/utils";
+import { eur, asset } from "@/lib/utils";
 
 // Example address, pre-filled (editable on the delivery screen).
 const DEFAULT_ADDRESS: Address = {
@@ -380,7 +380,7 @@ export default function App() {
                     <video
                       key={videoOpen.src}
                       className="aspect-video w-full"
-                      src={videoOpen.src}
+                      src={asset(videoOpen.src)}
                       controls
                       autoPlay
                       muted

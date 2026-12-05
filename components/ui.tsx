@@ -5,7 +5,7 @@ import {
   ImageIcon, Wifi, BatteryFull, SignalHigh,
   Check, Clock, Star, Zap, CreditCard, Lock, Loader2, X,
 } from "lucide-react";
-import { cn, eur } from "@/lib/utils";
+import { cn, eur, asset } from "@/lib/utils";
 import { STORES, type StoreId, type ExpertService } from "@/lib/data";
 
 /* ── Logótipo ────────────────────────────────────────────── */
@@ -15,7 +15,7 @@ export function LogoMark({ size = 34 }: { size?: number }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/images/logo-icon.png"
+      src={asset("/images/logo-icon.png")}
       alt="Doable"
       style={{ width: size, height: size, objectFit: "contain" }}
     />
@@ -27,7 +27,7 @@ export function Logo({ size = 26 }: { size?: number }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/images/logo-wordmark.png"
+      src={asset("/images/logo-wordmark.png")}
       alt="Doable — Imagine it, do it"
       className="block w-auto"
       style={{ height: size }}
@@ -40,7 +40,7 @@ export function LogoFull({ size = 48 }: { size?: number }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/images/logo-full.png"
+      src={asset("/images/logo-full.png")}
       alt="Doable — Imagine it, do it"
       className="block w-auto"
       style={{ height: size }}
@@ -174,7 +174,7 @@ export function SmartImg({
         // eslint-disable-next-line @next/next/no-img-element
         <img
           ref={ref}
-          src={src}
+          src={asset(src)}
           alt={alt}
           style={style}
           onLoad={() => setLoaded(true)}

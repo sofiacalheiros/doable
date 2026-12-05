@@ -20,3 +20,13 @@ export function eur(value: number, decimals = 0) {
 export function eurRange(min: number, max: number) {
   return `${min} – ${max} €`;
 }
+
+/**
+ * Prefixa um caminho de asset público (/images, /videos) com o base path do
+ * deploy (ex.: /doable no GitHub Pages). Em local fica igual.
+ */
+export function asset(path: string) {
+  const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
+  if (!path) return path;
+  return path.startsWith("/") ? `${base}${path}` : path;
+}
